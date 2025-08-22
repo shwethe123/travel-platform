@@ -11,6 +11,9 @@
     "postinstall": "prisma generate"
   },
   "dependencies": {
+    "@apollo/client": "^4.0.0",
+    "@apollo/experimental-nextjs-app-support": "^0.13.0",
+    "@apollo/react-hooks": "^4.0.0",
     "@apollo/server": "^5.0.0",
     "@as-integrations/next": "^4.0.0",
     "@next-auth/prisma-adapter": "^1.0.7",
